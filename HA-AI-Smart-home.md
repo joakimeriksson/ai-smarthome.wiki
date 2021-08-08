@@ -10,6 +10,6 @@ Probably need to change both backend and frontend:
 
 # Icons
 - sound pressure: bullhorn-outline
-- level
-- distance
+- level: altimeter
+- distance: 
 - frequency: waveform
