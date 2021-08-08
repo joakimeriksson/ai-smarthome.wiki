@@ -15,5 +15,6 @@ Probably need to change both backend and frontend:
 - frequency: waveform
 - direction/bearing: compass
 - speed: speedometer
+- mass: scale
 - pm2.5: dots-hexagon
 - pm10: dots-hexagon
