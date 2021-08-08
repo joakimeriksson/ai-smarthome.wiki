@@ -12,3 +12,4 @@ Probably need to change both backend and frontend:
 - sound pressure: bullhorn-outline
 - level
 - distance
+- frequency: waveform
