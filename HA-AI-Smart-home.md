@@ -11,5 +11,5 @@ Probably need to change both backend and frontend:
 # Icons
 - sound pressure: bullhorn-outline
 - level: altimeter
-- distance: 
+- distance: mapmarkerdistance
 - frequency: waveform
