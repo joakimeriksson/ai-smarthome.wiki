@@ -14,3 +14,4 @@ Probably need to change both backend and frontend:
 - distance: map-marker-distance
 - frequency: waveform
 - direction/bearing: compass
+- speed: speedometer
