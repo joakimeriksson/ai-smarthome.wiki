@@ -2,7 +2,7 @@ Welcome to the ai-smarthome wiki!
 
 This wiki is mainly for notes.
 
-#Home assistant sensor class / device class:
+# Home assistant sensor class / device class:
 Probably need to change both backend and frontend:
 - Backend: (stale) PR for adding sensors: https://github.com/home-assistant/core/pull/45508
 - Frontend: Icon-set: https://github.com/home-assistant/frontend/blob/dev/src/common/const.ts
