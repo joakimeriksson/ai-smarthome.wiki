@@ -18,3 +18,18 @@ Probably need to change both backend and frontend:
 - mass: scale
 - pm2.5: dots-hexagon
 - pm10: dots-hexagon
+
+
+# files
+
+core:
+- homeassistant/components/sensor/__init__.py
+- homeassistant/components/sensor/device_condition.py
+- homeassistant/components/sensor/device_trigger.py
+- homeassistant/components/sensor/strings.json 
+- homeassistant/const.py
+- tests/components/sensor/test_device_trigger.py
+- tests/testing_config/custom_components/test/sensor.py
+
+frontend:
+- src/common/const.ts
